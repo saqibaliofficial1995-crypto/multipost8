@@ -14,5 +14,30 @@
   "watermark": "@historiana",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in a rich, clear, awe-inspired male documentary storyteller voice with crisp, engaging Shorts energy:"
+  "style": "Read aloud in a rich, clear, awe-inspired male documentary storyteller voice with crisp, engaging Shorts energy:",
+  "visual": {
+    "style_label": "Tech Mono Documentary \u2022 Cyan Phrase (Lower)",
+    "caption_mode": "cinematic_phrase",
+    "font_name": "DejaVu Sans Mono",
+    "font_size": 44,
+    "primary_color": "&H00FFF8D0&",
+    "highlight_color": "&H00FFE500&",
+    "outline_color": "&H00180800&",
+    "bold": true,
+    "italic": false,
+    "border_style": 1,
+    "outline": 4,
+    "shadow": 3,
+    "alignment": 2,
+    "margin_v": 330,
+    "margin_lr": 85,
+    "text_case": "upper",
+    "words_per_chunk": 4,
+    "max_chars": 28,
+    "watermark": "HISTORIANA",
+    "wm_align": 9,
+    "wm_margin_v": 110,
+    "wm_margin_lr": 55,
+    "wm_size": 28
+  }
 }
